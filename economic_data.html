@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Economic Data &amp; Statistics</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- internal CSS -->
+    <style>
+
+        .header_aguilar img {
+            width: 300px;
+            height: 250px;
+            object-fit: cover;
+            border: 5px solid #716859;     
+            border-radius: 8px;
+            box-shadow: 0 0 0 2px #554a3b;  
+        }
+
+        .info_box_aguilar,
+        .child_aguilar {
+            background-color: rgba(255, 245, 230, 0.75);
+            padding: 15px;
+            line-height: 1.6;
+        }
+
+        .info_box_aguilar {
+            margin: 15px 0;
+            font-size: 15px;
+        }
+
+        .info_box_aguilar a {
+            color: #1a3a4e;
+        }
+
+        .parentcontainer_aguilar {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .child_aguilar {
+            box-sizing: border-box;
+            width: 32%;
+            font-size: 14px;
+        }
+
+        .child_aguilar h2 {
+            font-size: 18px;
+            text-align: center;
+        }
+
+        .title_aguilar {
+            color: white;
+            text-align: center;
+        }
+
+        .table_aguilar {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.6);
+        }
+
+        th {
+            background-color: rgba(26, 58, 78, 0.85);
+            color: white;
+        }
+
+        th, td {
+            border: 1px solid rgba(85, 74, 59, 0.6);
+            padding: 8px;
+        }
+
+        .stat {
+            background-color: rgba(185, 221, 242, 0.75);
+            border-radius: 5px;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .stat h3 {
+            font-size: 13px;
+            margin: 0;
+        }
+
+        .stat p {
+            font-size: 28px;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+
+        .footer_aguilar {
+            background-color: rgba(26, 58, 78, 0.7);
+            color: white;
+            text-align: center;
+            padding: 5px;
+            margin-top: 15px;
+        }
+
+        /* tablet */
+        @media screen and (max-width: 900px) {
+            .child_aguilar {
+                width: 48%;
+            }
+        }
+
+        /* mobile */
+        @media screen and (max-width: 600px) {
+            .parentcontainer_aguilar {
+                flex-direction: column;
+            }
+
+            .child_aguilar {
+                width: 100%;
+            }
+
+            .navbar_aguilar a {
+                display: block;
+                margin: 10px;
+            }
+
+            .header_aguilar img {
+                width: 90%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="background_aguilar"></div>
+
+<div class="header_aguilar">
+    <img src="c:\Users\cassie\Downloads\Image_3D3E0FBC-ED8E-4E1D-89AC-70D9869E8394.png" alt="Poverty and living conditions">
+    <h1>ECONOMIC DATA & STATISTICS</h1>
+</div>
+
+<div class="navbar_aguilar">
+    <a href="homepage.html">Home</a>
+    <a href="economic_data.html">Economic Data & Statistics</a>
+    <a href="economic_effect.html">Economic Effect Chain</a>
+    <a href="government_program.html">Government Programs</a>
+    <a href="proposed_solutions.html">Proposed Solutions</a>
+    <a href="references.html">References</a>
+    <a href="aboutus.html">About Us</a>
+</div>
+
+<div class="info_box_aguilar">
+    <h2>Economic Situation of the Philippines</h2>
+    <p>Ang kahirapan ay isa sa mga pangunahing suliraning pang-ekonomiya sa Pilipinas. Upang mas maunawaan ang kalagayan ng ating bansa, mahalagang suriin ang iba't ibang datos at estadistika na may direktang epekto sa pamumuhay ng mga Pilipino.</p>
+    <p>Sa pamamagitan ng mga economic indicators, makikita natin kung paano nakaaapekto ang paglago ng ekonomiya, implasyon, kawalan ng trabaho, at iba pang salik sa kita at kakayahan ng mga pamilya na matugunan ang kanilang pangunahing pangangailangan.</p>
+</div>
+
+<div class="info_box_aguilar">
+    <h2>Datos mula 2022 hanggang 2025</h2>
+    <div class="table_aguilar">
+        <table>
+            <tr><th>Indicator</th><th>2022</th><th>2023</th><th>2024</th><th>2025</th></tr>
+            <tr><td>Poverty Incidence (populasyon)</td><td>Walang datos*</td><td>15.5%</td><td>Walang datos*</td><td>9.7%</td></tr>
+            <tr><td>Paglago ng GDP</td><td>7.6%</td><td>5.5%</td><td>5.7%</td><td>4.4%</td></tr>
+            <tr><td>Implasyon</td><td>5.8%</td><td>6.0%</td><td>3.2%</td><td>1.7%</td></tr>
+            <tr><td>Kawalan ng Trabaho</td><td>5.4%</td><td>4.4%</td><td>3.8%</td><td>4.2%</td></tr>
+            <tr><td>Utang ng Pamahalaan sa GDP</td><td>60.9%</td><td>60.2%</td><td>60.7%</td><td>63.2%</td></tr>
+            <tr><td>Policy Rate ng BSP (katapusan ng taon)</td><td>5.50%</td><td>6.50%</td><td>5.75%</td><td>4.50%</td></tr>
+            <tr><td>Palitan ng Piso kada US$1 (average)</td><td>₱54.48</td><td>₱55.63</td><td>₱57.29</td><td>₱57.51</td></tr>
+            <tr><td>Trade Deficit (US$ bilyon)</td><td>58.3</td><td>52.6</td><td>54.33</td><td>49.17</td></tr>
+        </table>
+    </div>
+    <p>*Hindi taon-taon ang opisyal na poverty statistics.</p>
+    <p><b>Pagsusuri:</b> Bumaba ang poverty incidence mula 15.5% noong 2023 (humigit-kumulang 17.5 milyong Pilipino) tungong 9.7% noong 2025 (humigit-kumulang 11.08 milyon). Gayunpaman, bumagal ang paglago ng GDP at tumaas ang kawalan ng trabaho at utang noong 2025. Humina rin ang piso taon-taon, bagaman lumiit ang trade deficit noong 2025.</p>
+</div>
+
+<h2 class="title_aguilar">Pinakabagong Datos</h2>
+
+<div class="parentcontainer_aguilar">
+
+    <div class="child_aguilar">
+        <h2>1. Paglago ng GDP</h2>
+        <div class="stat"><h3>Real GDP Growth - Third Quarter 2026</h3><p>2.1%</p>Year-on-year growth</div>
+        <p>Ang Gross Domestic Product o GDP ay ang kabuuang halaga ng mga produkto at serbisyong nalikha sa loob ng isang bansa.</p>
+        <p>Lumago nang 2.1% ang real GDP ng Pilipinas sa ikatlong quarter ng 2026. Samantala, ang quarter-on-quarter growth ay 0.1%. Ang buong taong 2025 ay nagtala ng 4.4% na paglago.</p>
+        <p><b>Kaugnayan sa Kahirapan:</b> Kapag lumalago ang ekonomiya, maaaring magkaroon ng mas maraming oportunidad sa trabaho at negosyo. Gayunpaman, hindi awtomatikong nangangahulugan ang paglago ng GDP na nababawasan ang kahirapan kung hindi pantay ang pamamahagi ng kita.</p>
+    </div>
+
+    <div class="child_aguilar">
+        <h2>2. Antas ng Implasyon</h2>
+        <div class="stat"><h3>Inflation Rate - October 2026</h3><p>7.8%</p>Year-on-year</div>
+        <p>Ang implasyon ay ang patuloy na pagtaas ng pangkalahatang presyo ng mga produkto at serbisyo sa isang takdang panahon.</p>
+        <p>Noong Oktubre 2026, umabot sa 7.8% ang implasyon sa Pilipinas at nagtala ng 0.7% na buwan-sa-buwang pagbabago.</p>
+        <p><b>Kaugnayan sa Kahirapan:</b> Kapag tumataas ang presyo ng pagkain, pamasahe, kuryente, at iba pang pangunahing pangangailangan, nababawasan ang kakayahan ng mga pamilyang may mababang kita na tustusan ang kanilang pang-araw-araw na gastusin.</p>
+    </div>
+
+    <div class="child_aguilar">
+        <h2>3. Antas ng Interes</h2>
+        <div class="stat"><h3>BSP Target RRP Rate - October 2026</h3><p>5.50%</p></div>
+        <p>Ang antas ng interes ay ang porsiyentong binabayaran sa paghiram ng pera o kinikita mula sa pag-iimpok.</p>
+        <p>Ayon sa Bangko Sentral ng Pilipinas, ang antas ng interes ay 5.5% simula Oktubre 2026.</p>
+        <p><b>Kaugnayan sa Kahirapan:</b> Ang mataas na interes ay maaaring magpamahal sa pangungutang para sa mga negosyo at indibidwal. Maaari itong makaapekto sa pagpapalawak ng negosyo, paglikha ng trabaho, at kakayahan ng mga pamilyang magbayad ng kanilang utang.</p>
+    </div>
+
+    <div class="child_aguilar">
+        <h2>4. Antas ng Kawalan ng Trabaho</h2>
+        <div class="stat"><h3>Unemployment Rate - September 2026</h3><p>5.4%</p>Labor Force Participation: 64.5%</div>
+        <p>Ang kawalan ng trabaho ay tumutukoy sa kalagayan ng mga taong kabilang sa lakas-paggawa, walang trabaho, at naghahanap o handang magtrabaho.</p>
+        <p>Noong Setyembre 2026, naitala ang unemployment rate na 5.4%, samantalang ang labor force participation rate ay 64.5%.</p>
+        <p><b>Kaugnayan sa Kahirapan:</b> Ang kawalan ng trabaho ay nagdudulot ng kakulangan sa regular na kita. Dahil dito, nahihirapan ang mga pamilya na tustusan ang pagkain, edukasyon, kalusugan, at tirahan.</p>
+    </div>
+
+    <div class="child_aguilar">
+        <h2>5. Palitan ng Salapi</h2>
+        <div class="stat"><h3>Philippine Peso to US Dollar</h3><p>₱63.86</p>Per US Dollar - November 2026</div>
+        <p>Ang exchange rate o palitan ng salapi ay ang halaga ng isang pera kumpara sa pera ng ibang bansa.</p>
+        <p>Ayon sa Bangko Sentral ng Pilipinas, ang isang US Dollar ay katumbas ng humigit-kumulang ₱63.86.</p>
+        <p><b>Kaugnayan sa Kahirapan:</b> Kapag humihina ang piso, maaaring tumaas ang halaga ng mga inaangkat na produkto tulad ng langis, pagkain, at iba pang materyales. Maaari itong magdulot ng pagtaas ng presyo ng mga bilihin.</p>
+    </div>
+
+    <div class="child_aguilar">
+        <h2>6. Balanse ng Kalakalan</h2>
+        <div class="stat"><h3>Trade Balance - September 2026</h3><p>-$5.15 Billion</p>Trade Deficit</div>
+        <p>Ang balanse ng kalakalan ay ang pagkakaiba ng kabuuang halaga ng iniluluwas (exports) at inaangkat (imports) ng isang bansa.</p>
+        <p>Noong Setyembre 2026, nagtala ang Pilipinas ng trade deficit na humigit-kumulang US$5.15 bilyon. Nangangahulugan ito na mas mataas ang halaga ng imports kaysa exports.</p>
+        <p><b>Kaugnayan sa Kahirapan:</b> Ang malaking pag-asa sa imported na produkto ay maaaring magpataas ng gastos ng mga negosyo at mamimili, lalo na kung tumataas ang halaga ng palitan ng salapi.</p>
+    </div>
+
+    <div class="child_aguilar">
+        <h2>7. Utang ng Pamahalaan sa GDP</h2>
+        <div class="stat"><h3>Debt-to-GDP Ratio - 2025</h3><p>63.2%</p></div>
+        <p>Ang debt-to-GDP ratio ay ang paghahambing ng kabuuang utang ng pamahalaan sa kabuuang halaga ng produksyon ng ekonomiya.</p>
+        <p>Sa pagtatapos ng taong 2025, umabot sa 63.2% ang utang ng pamahalaan kumpara sa GDP.</p>
+        <p><b>Kaugnayan sa Kahirapan:</b> Ang malaking utang ng pamahalaan ay nangangailangan ng maayos na pamamahala upang matiyak na may sapat na pondo para sa edukasyon, kalusugan, imprastraktura, at mga programang panlipunan.</p>
+    </div>
+
+</div>
+
+<div class="info_box_aguilar">
+    <h2>Ugnayan ng mga Economic Indicators sa Kahirapan</h2>
+    <p>Ipinapakita ng mga datos na magkakaugnay ang iba't ibang salik sa ekonomiya. Ang mataas na implasyon ay nagpapamahal sa mga pangunahing bilihin, habang ang kawalan ng trabaho ay naglilimita sa kita ng mga pamilya.</p>
+    <p>Samakatuwid, mahalagang magkaroon ng mga epektibong programa at solusyon upang mapabuti ang kalagayan ng ekonomiya at mabawasan ang kahirapan sa Pilipinas.</p>
+</div>
+
+<div class="footer_aguilar">
+    <p>Kapatid sa Kaunlaran: Laban sa Kahirapan</p>
+    <p>Economic Awareness Website</p>
+</div>
+
+</body>
+</html>

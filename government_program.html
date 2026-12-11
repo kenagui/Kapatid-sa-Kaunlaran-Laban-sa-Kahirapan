@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Government Programs</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+       .header_aguilar,
+        .info_box_aguilar,
+        .navbar_aguilar,
+        .image_box_aguilar,
+        .footer_aguilar {
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .header_aguilar {
+            background-color: rgba(26, 58, 78, 0.6);
+            text-align: center;
+            padding: 10px;
+        }
+
+        .header_aguilar img {
+            width: 300px;
+            height: 250px;
+            object-fit: cover;
+            border: 5px solid #716859;
+            border-radius: 8px;
+            box-shadow: 0 0 0 2px #554a3b;  
+        }
+
+        .header_aguilar h1 {
+            color: #36383a;
+            font-size: 25px;
+            background-color: rgba(188, 214, 231, 0.85);
+            padding: 10px;
+        }
+
+
+        .info_box_aguilar {
+            background-color: rgba(255, 245, 230, 0.8);
+            padding: 15px;
+            margin: 15px 0;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* program layout */
+        .program_aguilar {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+            margin: 15px 0;
+        }
+
+        .program_aguilar .info_box_aguilar {
+            flex: 2;
+            margin: 0;
+        }
+
+        .program_aguilar ul {
+            padding-left: 20px;
+        }
+
+        .program_aguilar li {
+            margin-bottom: 22px;
+            text-align: justify;
+        }
+
+        .program_aguilar li:last-child {
+            margin-bottom: 0;
+        }
+
+        .images_aguilar {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .image_box_aguilar {
+            background-color: rgba(185, 221, 242, 0.75);
+            padding: 10px;
+            text-align: center;
+        }
+
+        .image_box_aguilar img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border: 3px solid #fff5e6;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        .footer_aguilar {
+            background-color: rgba(26, 58, 78, 0.7);
+            color: white;
+            text-align: center;
+            padding: 5px;
+            margin-top: 15px;
+        }
+
+        /* tablet */
+        @media screen and (max-width: 900px) {
+            .program_aguilar .info_box_aguilar {
+                flex: 1.6;
+            }
+
+            .image_box_aguilar img {
+                height: 150px;
+            }
+        }
+
+        /* mobile */
+        @media screen and (max-width: 600px) {
+            .program_aguilar {
+                flex-direction: column;
+            }
+
+            .images_aguilar {
+                width: 100%;
+            }
+
+            .navbar_aguilar a {
+                display: block;
+                margin: 10px;
+            }
+
+            .header_aguilar img {
+                width: 90%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="background_aguilar"></div>
+
+<div class="header_aguilar">
+    <img src="https://pantawid.dswd.gov.ph/wp-content/uploads/2021/04/28_IE-800x472.jpg" alt="Poverty in the Philippines">
+    <h1>GOVERNMENT PROGRAMS</h1>
+</div>
+
+<div class="navbar_aguilar">
+    <a href="homepage.html">Home</a>
+    <a href="economic_data.html">Economic Data &amp; Statistics</a>
+    <a href="economic_effect.html">Economic Effect Chain</a>
+    <a href="government_program.html">Government Programs</a>
+    <a href="proposed_solutions.html">Proposed Solutions</a>
+    <a href="references.html">References</a>
+    <a href="aboutus.html">About Us</a>
+</div>
+
+<div class="info_box_aguilar">
+    <h2>Programa ng Pamahalaan Laban sa Kahirapan</h2>
+    <p>Mayroong itinakdang programa para sa tulong pinansyal at social protection ang pamahalaan upang makatulong sa paglutas ng kahirapan.</p>
+</div>
+
+<div class="program_aguilar">
+
+    <!-- Impormasyon ng programa -->
+    <div class="info_box_aguilar">
+        <h2>Ang Pantawid Pamilyang Pilipino Program (4Ps)</h2>
+        <ul>
+            <li>Ito ay ang pambansang estratehiya ng pamahalaan para sa pagbabawas ng kahirapan, alinsunod sa Republic Act No. 11310 o ang &ldquo;Batas na nagsasabatas sa Pantawid Pamilyang Pilipino Program (4Ps),&rdquo; na nilagdaan noong Abril 17, 2019.</li>
+
+            <li>Hango sa sistemang <i>conditional cash transfer</i> na ipinatutupad sa iba pang mga umuunlad na bansa, ang 4Ps ay nagbibigay ng tulong-pinansyal sa mga benepisyaryo, sa kondisyong susunod sila sa mga takdang pamantayang itinakda ng programa.</li>
+
+            <li>Ang detalyadong layunin tungkol sa programang ito ay para pagbutihin ang kalusugan at nutrisyon ng mga bata at ina sa pamamagitan ng pagtataguyod ng pangangalagang pangkalusugan na pang-iwas; dagdagan ang bilang ng mga batang nagpapatala at pumapasok sa mga child development center at paaralan; makatulong sa pagbawas ng insidente ng child labor at sa pagtaas ng karaniwang rate ng pagkonsumo sa paggastos sa pagkain ng mga mahihirap na sambahayan; hikayatin ang mga magulang na mamuhunan sa kalusugan, nutrisyon, at edukasyon ng kanilang mga anak; at, pahusayin ang pagganap ng mga tungkulin bilang magulang ng mga benepisyaryo at ang kanilang pakikilahok sa mga aktibidad sa pagpapaunlad ng komunidad.</li>
+
+            <li>Ang mga tulong-pinansyal ay ang Health Grant na ₱750.00 bawat buwan para sa bawat sambahayan; Education Grant na ₱300.00 bawat bata sa elementarya, ₱500.00 bawat bata sa junior high school, at ₱700.00 bawat bata sa senior high school&mdash;na limitado sa hanggang tatlong bata bawat sambahayan sa loob ng 10 buwan sa isang taong panuruan; at Rice Subsidy na ₱600.00 bawat buwan para sa mga sambahayang aktibo at sumusunod sa mga itinakdang kondisyon. Ang mga tulong-pinansyal ay kinukwenta batay sa pagsunod sa mga nasabing kondisyon at ipinapamahagi tuwing dalawang buwan.</li>
+
+            <li>Nakakatulong ang 4Ps sa paglutas ng kahirapan sa pamamagitan ng pagbibigay ng tulong-pinansyal sa mga pamilyang nangangailangan. Dahil dito, mas nagkakaroon sila ng kakayahang matugunan ang mga pangangailangan ng kanilang mga anak, tulad ng edukasyon, kalusugan, at nutrisyon. Sa pangmatagalan, layunin nitong mabigyan ang mga bata ng mas magandang oportunidad upang makawala sa siklo ng kahirapan.</li>
+        </ul>
+    </div>
+
+    <!-- 3 larawan -->
+    <div class="images_aguilar">
+        <div class="image_box_aguilar">
+            <img src="c:\Users\cassie\Downloads\program1.webp" alt="Larawan 1 ng 4Ps">
+        </div>
+        <div class="image_box_aguilar">
+            <img src="c:\Users\cassie\Downloads\program2.webp" alt="Larawan 2 ng 4Ps">
+        </div>
+        <div class="image_box_aguilar">
+            <img src="c:\Users\cassie\Downloads\program3.webp" alt="Larawan 3 ng 4Ps">
+        </div>
+    </div>
+
+</div>
+
+<div class="footer_aguilar">
+    <p>Kapatid sa Kaunlaran: Laban sa Kahirapan</p>
+    <p>Economic Awareness Website</p>
+</div>
+
+
+</body>
+</html>

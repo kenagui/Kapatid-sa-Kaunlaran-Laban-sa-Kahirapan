@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Economic Effect Chain</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* frosted glass */
+        .header_aguilar,
+        .info_box_aguilar,
+        .navbar_aguilar,
+        .chain_left_aguilar,
+        .chain_right_aguilar,
+        .footer_aguilar {
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .header_aguilar {
+            background-color: rgba(26, 58, 78, 0.6);
+            text-align: center;
+            padding: 10px;
+        }
+
+        .header_aguilar img {
+            width: 300px;
+            height: 250px;
+            object-fit: cover;
+            border: 5px solid #716859;
+            border-radius: 8px;
+            box-shadow: 0 0 0 2px #554a3b;  
+        }
+
+        .header_aguilar h1 {
+            color: #36383a;
+            font-size: 25px;
+            background-color: rgba(188, 214, 231, 0.85);
+            padding: 10px;
+        }
+
+
+        .info_box_aguilar {
+            background-color: rgba(255, 245, 230, 0.8);
+            padding: 15px;
+            margin: 15px 0;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* effect chain layout */
+        .chain_aguilar {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .chain_row_aguilar {
+            display: flex;
+            gap: 10px;
+            align-items: stretch;
+        }
+
+        .chain_left_aguilar {
+            flex: 1;
+            background-color: rgba(185, 221, 242, 0.8);
+            padding: 15px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .chain_left_aguilar h3 {
+            margin: 0 0 8px 0;
+            font-size: 13px;
+            color: #554a3b;
+        }
+
+        .chain_left_aguilar p {
+            margin: 0;
+            font-size: 18px;
+            font-weight: bold;
+            color: #1a3a4e;
+        }
+
+        .chain_right_aguilar {
+            flex: 2;
+            background-color: rgba(255, 245, 230, 0.8);
+            padding: 15px;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .chain_right_aguilar p {
+            margin: 0;
+        }
+
+        /* final box */
+        .chain_final_aguilar .chain_left_aguilar {
+            background-color: rgba(26, 58, 78, 0.85);
+        }
+
+        .chain_final_aguilar .chain_left_aguilar h3 {
+            color: rgb(185, 221, 242);
+        }
+
+        .chain_final_aguilar .chain_left_aguilar p {
+            color: white;
+        }
+
+        /* arrow */
+        .arrow_row_aguilar {
+            display: flex;
+            gap: 10px;
+        }
+
+        .arrow_cell_aguilar {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 4px 0;
+        }
+
+        .arrow_spacer_aguilar {
+            flex: 2;
+        }
+
+        .arrow_line_aguilar {
+            width: 4px;
+            height: 28px;
+            background-color: rgb(185, 221, 242);
+        }
+
+        .arrow_head_aguilar {
+            width: 0;
+            height: 0;
+            border-left: 14px solid transparent;
+            border-right: 14px solid transparent;
+            border-top: 18px solid rgb(185, 221, 242);
+        }
+
+        .title_aguilar {
+            color: white;
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        /* gabay na tanong */
+        .guide_aguilar {
+            display: flex;
+            gap: 10px;
+            margin: 15px 0;
+        }
+
+        .guide_box_aguilar {
+            flex: 1;
+            margin: 0;
+            font-size: 14px;
+        }
+
+        .guide_box_aguilar h3 {
+            font-size: 16px;
+            color: #1a3a4e;
+            margin-top: 0;
+        }
+
+        .footer_aguilar {
+            background-color: rgba(26, 58, 78, 0.7);
+            color: white;
+            text-align: center;
+            padding: 5px;
+            margin-top: 15px;
+        }
+
+        /* tablet */
+        @media screen and (max-width: 900px) {
+            .guide_aguilar {
+                flex-wrap: wrap;
+            }
+
+            .guide_box_aguilar {
+                flex: 1 1 45%;
+            }
+
+            .chain_left_aguilar {
+                flex: 1;
+            }
+
+            .chain_right_aguilar {
+                flex: 1.5;
+            }
+
+            .arrow_spacer_aguilar {
+                flex: 1.5;
+            }
+        }
+
+        /* mobile */
+        @media screen and (max-width: 600px) {
+            .chain_row_aguilar {
+                flex-direction: column;
+            }
+
+            .arrow_spacer_aguilar {
+                display: none;
+            }
+
+            .guide_aguilar {
+                flex-direction: column;
+            }
+
+            .guide_box_aguilar {
+                flex: none;
+            }
+
+            .navbar_aguilar a {
+                display: block;
+                margin: 10px;
+            }
+
+            .header_aguilar img {
+                width: 90%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="background_aguilar"></div>
+
+<div class="header_aguilar">
+    <img src="c:\Users\cassie\Downloads\effect.webp" alt="Poverty in the Philippines">
+    <h1>ECONOMIC EFFECT CHAIN</h1>
+</div>
+
+<div class="navbar_aguilar">
+    <a href="homepage.html">Home</a>
+    <a href="economic_data.html">Economic Data & Statistics</a>
+    <a href="economic_effect.html">Economic Effect Chain</a>
+    <a href="government_program.html">Government Programs</a>
+    <a href="proposed_solutions.html">Proposed Solutions</a>
+    <a href="references.html">References</a>
+    <a href="aboutus.html">About Us</a>
+</div>
+
+<div class="info_box_aguilar">
+    <h2>Paano Nagkakaugnay ang mga Epekto ng Kahirapan?</h2>
+    <p>Ipinapakita ng chain na ito kung paano nagsisimula ang kahirapan at unti-unting lumalala hanggang maapektuhan ang buong ekonomiya. Ang bawat epekto ay bunga ng naunang pangyayari.</p>
+</div>
+
+<div class="chain_aguilar">
+
+    <div class="chain_row_aguilar">
+        <div class="chain_left_aguilar">
+            <h3>SULIRANING PANG-EKONOMIYA</h3>
+            <p>Kahirapan</p>
+        </div>
+        <div class="chain_right_aguilar">
+            <p>Ayon sa Social Weather Stations (SWS), umabot sa 55% ang self-rated poverty noong Setyembre 2026, mula sa 49% noong Hunyo 2026. Ipinapakita nito na marami pa ring pamilyang Pilipino ang nakararanas ng kahirapan.</p>
+        </div>
+    </div>
+
+    <div class="arrow_row_aguilar">
+        <div class="arrow_cell_aguilar"><div class="arrow_line_aguilar"></div><div class="arrow_head_aguilar"></div></div>
+        <div class="arrow_spacer_aguilar"></div>
+    </div>
+
+    <!-- Unang Epekto -->
+    <div class="chain_row_aguilar">
+        <div class="chain_left_aguilar">
+            <h3>UNANG EPEKTO</h3>
+            <p>Kakulangan sa Pangunahing Pangangailangan</p>
+        </div>
+        <div class="chain_right_aguilar">
+            <p>Dahil sa kahirapan, maraming pamilya ang nahihirapang matugunan ang kanilang mga pangunahing pangangailangan tulad ng sapat na pagkain, edukasyon, kalusugan, ligtas na tirahan, at seguridad.</p>
+        </div>
+    </div>
+
+    <div class="arrow_row_aguilar">
+        <div class="arrow_cell_aguilar"><div class="arrow_line_aguilar"></div><div class="arrow_head_aguilar"></div></div>
+        <div class="arrow_spacer_aguilar"></div>
+    </div>
+
+    <!-- Ikalawang Epekto -->
+    <div class="chain_row_aguilar">
+        <div class="chain_left_aguilar">
+            <h3>IKALAWANG EPEKTO</h3>
+            <p>Kakulangan sa Edukasyon at Trabaho</p>
+        </div>
+        <div class="chain_right_aguilar">
+            <p>Dahil sa kakulangan sa pinansyal na kakayahan, may mga batang nahihirapang makapagpatuloy sa pag-aaral. Dahil dito, nagiging limitado ang kanilang kaalaman at kasanayan upang makakuha ng maayos na trabaho at sapat na kita, na maaaring magpatuloy sa siklo ng kahirapan.</p>
+        </div>
+    </div>
+
+    <div class="arrow_row_aguilar">
+        <div class="arrow_cell_aguilar"><div class="arrow_line_aguilar"></div><div class="arrow_head_aguilar"></div></div>
+        <div class="arrow_spacer_aguilar"></div>
+    </div>
+
+    <!-- Ikatlong Epekto -->
+    <div class="chain_row_aguilar">
+        <div class="chain_left_aguilar">
+            <h3>IKATLONG EPEKTO</h3>
+            <p>Paglala ng mga Suliraning Panlipunan</p>
+        </div>
+        <div class="chain_right_aguilar">
+            <p>Ang kahirapan ay maaaring magdulot ng malnutrisyon, kawalan ng trabaho, child labor, at hindi pantay na oportunidad. Maaari rin nitong mapataas ang panganib ng pagsasamantala at iba pang suliraning panlipunan.</p>
+        </div>
+    </div>
+
+    <div class="arrow_row_aguilar">
+        <div class="arrow_cell_aguilar"><div class="arrow_line_aguilar"></div><div class="arrow_head_aguilar"></div></div>
+        <div class="arrow_spacer_aguilar"></div>
+    </div>
+
+    <div class="chain_row_aguilar chain_final_aguilar">
+        <div class="chain_left_aguilar">
+            <h3>EPEKTO SA EKONOMIYA</h3>
+            <p>Pagbagal ng Paglago ng Ekonomiya</p>
+        </div>
+        <div class="chain_right_aguilar">
+            <p>Kapag maraming mamamayan ang may mababang kita, bumababa ang kanilang purchasing power o kakayahang bumili ng mga produkto at serbisyo. Naaapektuhan nito ang mga negosyo dahil maaaring bumaba ang demand sa kanilang mga produkto. Maaari rin itong humantong sa pagbaba ng produktibidad at pagbagal ng paglago ng ekonomiya.</p>
+        </div>
+    </div>
+
+</div>
+
+<h2 class="title_aguilar">Mga Gabay na Tanong</h2>
+
+<div class="guide_aguilar">
+
+    <div class="info_box_aguilar guide_box_aguilar">
+        <h3>1.Anong konkretong hakbang, programa, o polisiya ang maaaring gawin ng pamahalaan upang matugunan ang suliraning pang-
+            ekonomiyang tinalakay sa balita?</h3>
+        <p>Ang mga konkretong hakbang na dapat gawin ng pamahalaan upang matugunan ang problema sa kahirapan ay ang paggawa ng mga paraan para sa dagdag na trabaho tulad ng paghikayat ng mga mamumuhunan mula sa lokal at foreign investors. Kailangan din gumawa ng paraan ang pamahalaan na taasan ang kalidad ng edukasyon at siguraduhin na ang lahat ng mga bata na gustong mag-aral ay mabigyan ng edukasyon. Kailangan din mabigyan ang mga mamamayan ng basic na pangangailangan tulad ng medikal, patubig, pabahay at iba pa.</p>
+    </div>
+
+    <div class="info_box_aguilar guide_box_aguilar">
+        <h3>2. Bilang isang mag-aaral, paano mo mapaghahandaan ang suliraning ito sa hinaharap?</h3>
+        <p>Bilang isang mag-aaral, pagbubutihin namin ang aming pag-aaral at sisikapin makatapos upang makatulong sa ating bayan. Kung kakayanin, magtatayo ako ng negosyo o mamumuhunan upang makagawa ng dagdag na mga trabaho para sa mga Pilipino.</p>
+    </div>
+
+    <div class="info_box_aguilar guide_box_aguilar">
+        <h3>3. Paano nakatutulong ang pag-unawa sa mga ugnayan at epekto ng mga pangyayaring pang-ekonomiya sa pagsusuri ng kalagayan
+            at pag-unlad ng ekonomiya?</h3>
+        <p>Dahil sa pag-unawa sa ugnayan at epekto ng mga pangyayari pang-ekonomiya, mas naging malinaw sa amin ang iba't ibang epekto na mangyayari o mararanasan dahil sa mga suliraning pang-ekonomiya na kinakaharap ng bansa.</p>
+    </div>
+
+</div>
+
+
+<div class="footer_aguilar">
+    <p>Kapatid sa Kaunlaran: Laban sa Kahirapan</p>
+    <p>Economic Awareness Website</p>
+</div>
+
+
+</body>
+</html>
